@@ -12,6 +12,8 @@ In Roblox Studio, create a folder layout matching this structure:
 
 Copy the scripts from the repository into their matching modules (for example, `Engine.luau` into `Engine` and `Config.luau` into `Config`).
 
+Warning. **You need to turn on EditableImages in your game. Your account must be 13+ ID-Verified to do it.**
+
 ## Usage Example
 
 Create a wrapper / runner script (for example a `LocalScript`) that builds the GUI, creates the `EditableImage` canvas, and runs the engine:
